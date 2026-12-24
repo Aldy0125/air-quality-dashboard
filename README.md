@@ -30,16 +30,13 @@ Dasbor ini menampilkan data kualitas udara dalam bentuk tabel, ringkasan, dan gr
 
 ---
 
-## Struktur Proyek
+## Tampilan dan berkas utama
 
-```
-air-quality-dashboard/
-│── index.html
-│── app.js
-│── README.md
-```
+![Tampilan dasbor kualitas udara Medan](dashboard.png)
 
----
+- [Halaman utama](index.html) menyusun tampilan.
+- [Program JavaScript](app.js) mengolah data dan menampilkan grafik.
+- [Lembar gaya](style.css) mengatur tampilan halaman.
 
 ## Cara Menjalankan
 
@@ -64,7 +61,7 @@ cd air-quality-dashboard
 
 ## Sumber Data
 
-Data yang digunakan merupakan data AQI berdasarkan pengamatan nyata, namun pada implementasi menggunakan simulasi API (JavaScript Promise) untuk keperluan pembelajaran antarmuka web.
+Aplikasi menyimulasikan permintaan data melalui `Promise` di JavaScript. Grafik menunjukkan data contoh yang dimuat aplikasi. Untuk mengetahui kondisi udara saat ini, pengguna memerlukan sumber data langsung.
 
 ---
 
